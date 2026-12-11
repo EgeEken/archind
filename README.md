@@ -36,9 +36,9 @@ Use **Uninstall** on the app's Home screen or Windows **Installed apps**. Uninst
 
 ## Planned roadmap for new features
 
+- Better face and person recognition.
 - Better image-quality assessment. Including better sharpness and focus evaluation.
 - OCR and searchable video speech transcripts.
-- Optional local SSD caching of indexes stored on external hard drives for faster browsing.
 - GIF support.
 - Eventually, mobile support.
 
