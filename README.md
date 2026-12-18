@@ -4,7 +4,7 @@ A Windows app for sorting through and managing large photo and video archives.
 
 The app runs fully locally and offline. Indexing and ordinary browsing do not require an account or uploading your media or any sort of data collection.
 
-**[Download the Archive Indexation 1.1 Beta](https://github.com/EgeEken/archind/releases/download/v1.1-beta/Archive.Indexation.Setup.1.1.exe)** · [Report a problem or suggest a feature](https://github.com/EgeEken/archind/issues)
+**[Download Archive Indexation 1.2](https://github.com/EgeEken/archind/releases/download/v1.2-beta/Archive.Indexation.Setup.1.2.exe)** · [Report a problem or suggest a feature](https://github.com/EgeEken/archind/issues)
 
 ## What you can do
 
@@ -36,10 +36,6 @@ Use **Uninstall** on the app's Home screen or Windows **Installed apps**. Uninst
 
 ## Planned roadmap for new features
 
-- Better face and person recognition.
-- Better image-quality assessment. Including better sharpness and focus evaluation.
-- OCR and searchable video speech transcripts.
-- GIF support.
 - Eventually, mobile support.
 
 ## Feedback
